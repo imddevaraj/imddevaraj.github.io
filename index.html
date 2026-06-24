@@ -18,6 +18,7 @@
       <nav class="nav__links" id="navLinks">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -32,6 +33,7 @@
   <section class="hero" id="hero">
     <div class="hero__bg"></div>
     <div class="container hero__inner">
+      <img src="profile.jpg" alt="Devaraj Durairaj" class="hero__avatar" width="160" height="160" />
       <p class="hero__eyebrow">Chennai, Tamil Nadu, India</p>
       <h1 class="hero__name">Devaraj Durairaj</h1>
       <p class="hero__title">
@@ -166,10 +168,193 @@
     </div>
   </section>
 
-  <!-- Skills -->
-  <section class="section" id="skills">
+  <!-- Projects -->
+  <section class="section" id="projects">
     <div class="container">
-      <span class="section__kicker">03 — Expertise</span>
+      <span class="section__kicker">03 — Selected Work</span>
+      <h2 class="section__title">Projects</h2>
+      <div class="proj__grid">
+
+        <article class="proj-card">
+          <span class="proj-card__role">Product Owner &amp; Lead Architect</span>
+          <h3>Origo Enterprise Data Platform</h3>
+          <p>Designed and led a centralized enterprise data platform using Apache Iceberg and AWS S3 to consolidate telemetry, credential, device, and application data across multiple products.</p>
+          <ul>
+            <li>Architected enterprise data lake &amp; analytics platform</li>
+            <li>Implemented large-scale ingestion pipelines</li>
+            <li>Enabled self-service analytics through Superset</li>
+            <li>Established data governance &amp; reconciliation frameworks</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Apache Iceberg</span><span class="chip">S3</span><span class="chip">PostgreSQL</span><span class="chip">Superset</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Senior Architect</span>
+          <h3>Linq Cloud IoT Device Management Platform</h3>
+          <p>Architected a cloud-native device management platform for HID access control devices — reader provisioning, firmware updates, remote configuration, and lifecycle management.</p>
+          <ul>
+            <li>Defined cloud-edge architecture</li>
+            <li>Built scalable device management APIs</li>
+            <li>Enabled secure remote firmware management</li>
+            <li>Supported enterprise-scale deployments</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Java</span><span class="chip">REST APIs</span><span class="chip">IoT</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Senior Architect</span>
+          <h3>Multi-Tenant SaaS Platform Modernization</h3>
+          <p>Led modernization of an enterprise SaaS platform supporting organization, user, technician, credential, and device management capabilities.</p>
+          <ul>
+            <li>Improved scalability &amp; tenant isolation</li>
+            <li>Enhanced platform reliability</li>
+            <li>Standardized cloud architecture patterns</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">Java</span><span class="chip">PostgreSQL</span><span class="chip">MongoDB</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Security Architect</span>
+          <h3>Security Hardening &amp; SSDL Compliance Program</h3>
+          <p>Established secure software development lifecycle practices and security governance across cloud and device management platforms.</p>
+          <ul>
+            <li>Security-by-design implementation</li>
+            <li>Threat modeling &amp; architecture reviews</li>
+            <li>API security improvements</li>
+            <li>Compliance readiness initiatives</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">OAuth2</span><span class="chip">JWT</span><span class="chip">AWS KMS</span><span class="chip">Security Frameworks</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Solution Architect</span>
+          <h3>Enterprise Observability Platform</h3>
+          <p>Implemented an enterprise-wide monitoring, logging, and distributed tracing framework.</p>
+          <ul>
+            <li>OpenTelemetry adoption</li>
+            <li>Centralized logging architecture</li>
+            <li>Distributed tracing implementation</li>
+            <li>SRE operational dashboards</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Grafana</span><span class="chip">Prometheus</span><span class="chip">Loki</span><span class="chip">Tempo</span><span class="chip">OpenTelemetry</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Principal Architect</span>
+          <h3>AWS Private Cloud Deployment Platform</h3>
+          <p>Designed a fully isolated private cloud deployment model for enterprise customers requiring dedicated infrastructure and customer-managed operations.</p>
+          <ul>
+            <li>Secure deployment architecture</li>
+            <li>Customer-managed firmware lifecycle support</li>
+            <li>Dedicated KMS &amp; security model</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">AWS</span><span class="chip">KMS</span><span class="chip">Cloud Infrastructure</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Product Owner &amp; Architect</span>
+          <h3>Mobile Credential Analytics &amp; Reconciliation Platform</h3>
+          <p>Built an analytics and reconciliation framework for mobile credential adoption, lifecycle tracking, and business reporting.</p>
+          <ul>
+            <li>Automated data quality validation</li>
+            <li>Credential lifecycle analytics</li>
+            <li>Executive reporting dashboards</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">SQL</span><span class="chip">Python</span><span class="chip">AWS</span><span class="chip">Superset</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Product Architect</span>
+          <h3>API Metering &amp; Subscription Management Platform</h3>
+          <p>Designed API consumption metering and subscription management capabilities to support usage-based business models.</p>
+          <ul>
+            <li>API usage analytics</li>
+            <li>Licensing integration</li>
+            <li>Tenant-level reporting</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">API Gateway</span><span class="chip">PostgreSQL</span><span class="chip">AWS</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">AI &amp; Integration Architect</span>
+          <h3>Enterprise MCP Integration Platform</h3>
+          <p>Designed a Model Context Protocol (MCP) architecture enabling AI-driven access to enterprise device management and operational workflows.</p>
+          <ul>
+            <li>MCP server architecture</li>
+            <li>Tool exposure framework</li>
+            <li>AI-agent integration capabilities</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">MCP</span><span class="chip">OpenAPI</span><span class="chip">REST APIs</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">AI Solution Architect</span>
+          <h3>AI-Powered Mobile Access Configuration Optimizer</h3>
+          <p>Designed a telemetry-driven AI solution to improve mobile access performance and user experience.</p>
+          <ul>
+            <li>AI recommendation engine</li>
+            <li>Operational insights automation</li>
+            <li>Failure pattern analysis</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Gemini</span><span class="chip">ADK</span><span class="chip">Agentic AI</span><span class="chip">Python</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Enterprise Architect</span>
+          <h3>Spec-Driven Development (SDD) Transformation</h3>
+          <p>Led organization-wide adoption of OpenAPI-first development practices.</p>
+          <ul>
+            <li>Automated SDK generation</li>
+            <li>API governance framework</li>
+            <li>Improved developer productivity</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">OpenAPI</span><span class="chip">Swagger</span><span class="chip">CI/CD</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <span class="proj-card__role">Solution Architect</span>
+          <h3>Firmware Lifecycle Management Platform</h3>
+          <p>Designed scalable firmware deployment and lifecycle management capabilities for access control devices.</p>
+          <ul>
+            <li>Secure firmware distribution</li>
+            <li>Deployment orchestration</li>
+            <li>Performance optimization for large device fleets</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">IoT</span><span class="chip">AWS</span><span class="chip">Java</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <span class="section__kicker">04 — Expertise</span>
       <h2 class="section__title">Skills &amp; Focus Areas</h2>
       <div class="skills__grid">
         <div class="skill-card">
@@ -237,9 +422,9 @@
   </section>
 
   <!-- Education -->
-  <section class="section section--alt" id="education">
+  <section class="section" id="education">
     <div class="container">
-      <span class="section__kicker">04 — Learning</span>
+      <span class="section__kicker">05 — Learning</span>
       <h2 class="section__title">Education</h2>
       <div class="edu__grid">
         <div class="edu-card">
@@ -269,7 +454,7 @@
   <!-- Contact -->
   <section class="section contact" id="contact">
     <div class="container contact__inner">
-      <span class="section__kicker">05 — Contact</span>
+      <span class="section__kicker">06 — Contact</span>
       <h2 class="section__title">Let's build something meaningful</h2>
       <p class="contact__lead">
         Open to conversations about architecture, AI, and data-driven transformation.
